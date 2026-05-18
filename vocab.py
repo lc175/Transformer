@@ -63,3 +63,4 @@ class Vocabulary:
                 continue
             tokens.append(token)
         return tokens
+

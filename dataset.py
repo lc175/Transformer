@@ -26,3 +26,5 @@ class TextClassificationDataset(Dataset):
             "attention_mask": torch.tensor(attention_mask, dtype=torch.long),
             "label": torch.tensor(self.labels[idx], dtype=torch.long),
         }
+
+

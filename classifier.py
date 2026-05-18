@@ -70,16 +70,3 @@ class TransformerEncoderClassifier(nn.Module):
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
